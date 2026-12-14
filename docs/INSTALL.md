@@ -1,4 +1,4 @@
-# Installation and update — 0.3.3
+# Installation and update — 0.3.4
 
 1. Open **HACS**, search for **Irrigation** and download it. You can also [open its HACS listing](https://my.home-assistant.io/redirect/hacs_repository/?owner=MojitoDevelop&repository=irrigation-integration&category=integration).
 2. Restart Home Assistant.
@@ -11,10 +11,10 @@ type: custom:irrigation-schedule-integration-card
 
 The old `custom:irrigation-schedule-card` belongs to the earlier flow/package version. Remove old resources for that card from active dashboard use.
 
-The integration automatically registers its JavaScript. If the new card is missing, open `/irrigation_schedule/irrigation-schedule-card.js?v=0.3.3` on your HA server and check it returns the JavaScript bootstrap with the bundle path `/irrigation_schedule/0.3.3/irrigation-schedule-card.js`. If necessary, add this dashboard resource manually:
+The integration automatically registers its JavaScript. If the new card is missing, open `/irrigation_schedule/irrigation-schedule-card.js?v=0.3.4` on your HA server and check it returns the JavaScript bootstrap with the bundle path `/irrigation_schedule/0.3.4/irrigation-schedule-card.js`. If necessary, add this dashboard resource manually:
 
 ```yaml
-url: /irrigation_schedule/irrigation-schedule-card.js?v=0.3.3
+url: /irrigation_schedule/irrigation-schedule-card.js?v=0.3.4
 type: module
 ```
 

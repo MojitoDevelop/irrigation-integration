@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4 — Schedule editor scrolling
+
+- Keep the dashboard scroll position stable when opening, saving or cancelling a schedule by synchronizing the time wheels after the list is rendered.
+- Update the versioned card URL so browsers load the fix after the HACS update.
+
 ## 0.3.3 — HACS catalog installation
 
 - Lead English and Polish installation instructions with HACS catalog search and a My Home Assistant button.

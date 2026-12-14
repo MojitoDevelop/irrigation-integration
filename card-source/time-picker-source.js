@@ -107,7 +107,11 @@ class IrrigationIntegrationTimePicker extends ElementBase {
         if (!this._drag?.moved) this._settle(wheel);
       });
     }
-    this._sync();
+    // Setting scrollTop forces layout. Wait for the parent to fill
+    // the entries before synchronizing the time wheels.
+    queueMicrotask(() => {
+      if (this.isConnected) this._sync();
+    });
     this.disabled = this._disabled;
   }
   disconnectedCallback() {
